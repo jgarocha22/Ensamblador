@@ -20,7 +20,7 @@ start:
         INC SI              ; Incrementamos SI
         INC SI              ; Incrementamos SI
         cmp bx,SI           ; Comparamos SI con bx
-        ja sumar            ; Si SI != bx salta a sumar
+        ja sumar            ; Si SI < bx salta a sumar
     
     fin:
         mov word suma,ax    ; Guardamos en suma el valor de ax
